@@ -24,7 +24,7 @@ intelligence, regularly experimenting with machine learning and computer vision.
 <img src="./hd-stack.svg" width="620" alt="stack"/>
 
 <samp>python &nbsp; c &nbsp; c++ &nbsp; java &nbsp; c# &nbsp; html5 &nbsp; javascript &nbsp; mysql &nbsp; mongodb &nbsp; sqlite</samp><br>
-<samp>pytorch &nbsp; tensorflow &nbsp; pandas &nbsp; numpy &nbsp; figma &nbsp; photoshop &nbsp; unity &nbsp; opengl &nbsp; arduino</samp>
+<samp>pytorch &nbsp; tensorflow &nbsp; pandas &nbsp; numpy &nbsp; unity &nbsp; opengl &nbsp; arduino</samp>
 
 <img src="./hd-projects.svg" width="620" alt="projects"/>
 
